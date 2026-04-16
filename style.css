@@ -1,5 +1,4 @@
 .banner{
-    background: skyblue;
     width:100%;
     height:400px;
     padding: 100px;
@@ -13,6 +12,9 @@
 }
 .nav-link:hover {
   color: red !important;
+  font-weight: bold;
+  transition: 0.3s;
+  font-size: large;
 }
 .course-list {
   list-style: none;
